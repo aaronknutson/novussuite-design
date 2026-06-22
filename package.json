@@ -1,0 +1,17 @@
+{
+  "name": "novussuite-design",
+  "version": "0.1.0",
+  "description": "Shared NovusSuite design system — Tailwind preset, runtime tokens, and design thesis.",
+  "private": true,
+  "main": "tailwind-preset.js",
+  "files": [
+    "tailwind-preset.js",
+    "tokens.css",
+    "claude-skill/"
+  ],
+  "exports": {
+    "./tailwind-preset": "./tailwind-preset.js",
+    "./tokens.css": "./tokens.css"
+  },
+  "license": "UNLICENSED"
+}

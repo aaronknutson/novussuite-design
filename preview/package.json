@@ -1,0 +1,29 @@
+{
+  "name": "novussuite-design-preview",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local preview app for visualizing the NovusSuite design tokens. Consumes the repo's tailwind-preset.js and tokens.css via relative paths — nothing published.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.2.8",
+    "@fontsource/ibm-plex-mono": "^5.2.7",
+    "@fontsource/inter": "^5.0.18",
+    "@fontsource/jetbrains-mono": "^5.0.20",
+    "@fontsource/martian-mono": "^5.2.7",
+    "@fontsource/saira": "^5.2.11",
+    "@fontsource/space-grotesk": "^5.0.18",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4",
+    "vite": "^5.3.1"
+  }
+}

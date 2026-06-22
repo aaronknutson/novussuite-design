@@ -1,0 +1,34 @@
+/*
+ * novussuite-design — runtime token layer.
+ * Import once in your app entry (e.g. src/main.jsx): import 'novussuite-design/tokens.css';
+ *
+ * These are the master-brand defaults (hi-vis orange). The accent is the ONLY thing that
+ * flexes per industry / per customer / for white-label. To theme a workspace at runtime,
+ * override these three vars on :root (or a wrapper) — every accent utility follows.
+ *
+ * For white-label with no flash of the master brand, inject the override into the served
+ * HTML <head> based on the resolved tenant, BEFORE the app's CSS loads:
+ *
+ *   <style>:root{--accent:29 158 117;--accent-hover:15 110 86;--accent-contrast:255 255 255}</style>
+ *
+ * Channel format is "R G B" (space-separated) so Tailwind's rgb(var(--accent) / <alpha>)
+ * opacity utilities work.
+ */
+
+:root {
+  /* Master brand accent — hi-vis orange #D85A30 */
+  --accent: 216 90 48;
+  --accent-hover: 190 74 38;     /* #BE4A26 */
+  --accent-contrast: 255 255 255; /* text/icon color on top of the accent fill */
+}
+
+/*
+ * Example per-industry presets (set --accent on the workspace root). The seed→ramp util in
+ * this package generates --accent-hover and a contrast-checked --accent-contrast from a
+ * single seed; do not hand-pick shades. Verify AA (4.5:1 text, 3:1 UI) and auto-adjust
+ * lightness if the seed fails.
+ *
+ *   [data-accent="auto"]         { --accent: 216 90 48; }   // orange
+ *   [data-accent="healthcare"]   { --accent: 29 158 117; }  // teal
+ *   [data-accent="construction"] { --accent: 239 159 39; }  // amber
+ */
